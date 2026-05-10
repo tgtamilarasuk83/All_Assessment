@@ -1,0 +1,88 @@
+{
+  "id": "52164427-ceb1-4198-bfd3-1c8c5dcb41e2",
+  "version": "2.0",
+  "name": "tutorialsNinja",
+  "url": "https://tutorialsninja.com/demo/ ",
+  "tests": [{
+    "id": "719ae504-6978-41ca-b8cd-78d433e7ae1a",
+    "name": "Untitled",
+    "commands": []
+  }, {
+    "id": "698ee0ba-3a4a-4503-88de-dc1fc07cf329",
+    "name": "Iphone_Price_Check",
+    "commands": [{
+      "id": "46cc2870-2867-4ece-914c-2f7bec57f27c",
+      "comment": "",
+      "command": "open",
+      "target": "https://tutorialsninja.com/demo/ ",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c6247f1c-c467-4127-b8ea-5239bf9c8d1e",
+      "comment": "",
+      "command": "storeText",
+      "target": "xpath=//body[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[2]/p[2]",
+      "targets": [],
+      "value": "p1"
+    }, {
+      "id": "db5d22c9-2d49-457d-a770-b6dddeec90b1",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//a[contains(text(),'iPhone')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3272ffcc-eeb8-416f-bd74-6faca728bded",
+      "comment": "",
+      "command": "pause",
+      "target": "4000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a124111b-107e-4e7d-a056-b0635a6455c8",
+      "comment": "",
+      "command": "storeText",
+      "target": "//h2[normalize-space()='$123.20']",
+      "targets": [],
+      "value": "p2"
+    }, {
+      "id": "4f5cdf5c-147a-4e6c-9381-4ce550879869",
+      "comment": "",
+      "command": "verifyText",
+      "target": "//h2[normalize-space()='$123.20']",
+      "targets": [],
+      "value": "${p1}"
+    }, {
+      "id": "131e0925-f60b-4441-8f00-cf2520907358",
+      "comment": "",
+      "command": "storeText",
+      "target": "xpath=//p[@class='intro']",
+      "targets": [],
+      "value": "description"
+    }, {
+      "id": "08da2d75-d25c-43bd-a33d-9cba1adc5ac1",
+      "comment": "",
+      "command": "echo",
+      "target": "${description}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "77e70b02-2254-468e-a818-36d62955a18e",
+      "comment": "",
+      "command": "echo",
+      "target": "${p2}",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "5a44fc71-daa6-42ec-8b5f-9a448f7e352c",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["719ae504-6978-41ca-b8cd-78d433e7ae1a"]
+  }],
+  "urls": ["https://tutorialsninja.com/demo/"],
+  "plugins": []
+}
